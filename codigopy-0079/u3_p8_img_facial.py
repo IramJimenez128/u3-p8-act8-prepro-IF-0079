@@ -4,9 +4,28 @@ import numpy as np
 img = cv2.imread('nadador.jpg', cv2.IMREAD_COLOR)
 cv2.imshow('Nadador Iram Jimenez NC = 0079', img)
 cv2.waitKey(0) 
-img[:,:,0]; img[:,:,2]; 
-cv2.imshow("Puerto verde nadador Iram Jimenez NC = 0079", img)
-cv2.waitKey(0) 
+import cv2
+import numpy as np
+
+# 1. Cargar la imagen
+img = cv2.imread("nadador.jpg")
+
+if img is None:
+    raise FileNotFoundError("No se pudo cargar 'nadador.jpg'. Verifica que esté en la misma carpeta.")
+
+# 2. Extraer cada canal en escala de grises (matriz 2D)
+
+solo_azul = np.zeros_like(img); solo_azul[:, :, 0] = img[:, :, 0]
+solo_verde = np.zeros_like(img); solo_verde[:, :, 1] = img[:, :, 1]
+solo_rojo = np.zeros_like(img); solo_rojo[:, :, 2] = img[:, :, 2]
+# 3. Mostrar los 3 puertos en ventanas separadas
+cv2.imshow("Puerto azul nadador Iram Jimenez NC = 0079", solo_azul)
+cv2.imshow("Puerto verde nadador Iram Jimenez NC = 0079", solo_verde)
+cv2.imshow("Puerto rojo nadador Iram Jimenez NC = 0079", solo_rojo)
+
+# Esperar a que presiones cualquier tecla y cerrar ventanas
+cv2.waitKey(0)
+cv2.destroyAllWindows()
 gray = cv2.imread('nadador.jpg', cv2.IMREAD_GRAYSCALE)
 cv2.imshow("Escala de grises nadador Iram Jimenez NC = 0079", gray)
 cv2.waitKey(0) 

@@ -2,8 +2,12 @@
 #### Iram Jimenez NC = 0079
 ## Imagen original
 ![alt text](image.png)
-## Aislar el puerto verde
-![alt text](image-1.png)
+## Imagen roja
+![alt text](image-8.png)
+## Imagen  verde
+![alt text](image-9.png)
+## Imagen azul
+![alt text](image-10.png)
 ## Escala de grises
 ![alt text](image-2.png)
 ## Deteccion de caras
