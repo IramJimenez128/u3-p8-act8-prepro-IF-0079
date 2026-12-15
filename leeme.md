@@ -11,7 +11,7 @@
 ## Escala de grises
 ![alt text](image-2.png)
 ## Deteccion de caras
-![alt text](image-4.png)
+![alt text](image-11.png)
 ## Imagen de rostro rotado
 ![alt text](image-5.png)
 ## Recorte de rostro
@@ -20,3 +20,5 @@
 ![alt text](nadador_resized.jpg)
 ## Imagen normalizada
 ![alt text](image-7.png)
+## Foto de la terminal
+![alt text](image-12.png)
